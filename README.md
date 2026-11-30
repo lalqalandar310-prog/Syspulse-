@@ -19,6 +19,14 @@ SysPulse sits quietly in the background of your Windows PC. It doesn't bother yo
 
 ---
 
+## 🎥 See It In Action
+
+[![Watch the SysPulse demo](https://img.youtube.com/vi/RC661zyr4Lo/maxresdefault.jpg)](https://www.youtube.com/watch?v=RC661zyr4Lo)
+
+A 45-second walkthrough: editing the config file, running SysPulse, and receiving live Telegram alerts. **[▶ Watch on YouTube](https://www.youtube.com/watch?v=RC661zyr4Lo)**
+
+---
+
 ## 💡 Kept lean on purpose
 
 SysPulse is **not a bloated security suite**. It focuses on a few critical events and sends them straight to your phone. No feature creep, no cloud dashboards — just a quiet, dependable watchman.
@@ -125,9 +133,12 @@ Everything you need to understand and configure SysPulse:
 ### In-Depth Guides
 - [🚀 Startup Monitor Guide](https://syspulse.pro/blog-startup-monitor) — How to monitor startup programs on Windows
 - [🔌 USB Alert Guide](https://syspulse.pro/blog-usb-alert) — Detecting USB insertions in real time
+- [📜 USB History & Logs Guide](https://syspulse.pro/blog-usb-history-logs) — Reviewing USB connection history on Windows
 - [🖥️ Process Monitor Guide](https://syspulse.pro/blog-process-monitor) — Monitoring new processes with Telegram alerts
+- [✅ Is This Process Safe? Guide](https://syspulse.pro/blog-check-process-safe) — How to check whether an unknown process is safe
 - [📊 CPU/RAM Monitor Guide](https://syspulse.pro/blog-cpu-ram-monitor) — Detecting resource anomalies
 - [⚔️ SysPulse vs Task Manager](https://syspulse.pro/blog-syspulse-vs-task-manager) — Why Task Manager isn't enough
+- [🔄 Autoruns Alternative Guide](https://syspulse.pro/blog-autoruns-alternative) — A lighter, alert-based alternative to manually checking Autoruns
 
 ### Legal
 - [Privacy Policy](https://syspulse.pro/privacy)

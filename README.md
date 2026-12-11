@@ -139,6 +139,10 @@ Everything you need to understand and configure SysPulse:
 - [📊 CPU/RAM Monitor Guide](https://syspulse.pro/blog-cpu-ram-monitor) — Detecting resource anomalies
 - [⚔️ SysPulse vs Task Manager](https://syspulse.pro/blog-syspulse-vs-task-manager) — Why Task Manager isn't enough
 - [🔄 Autoruns Alternative Guide](https://syspulse.pro/blog-autoruns-alternative) — A lighter, alert-based alternative to manually checking Autoruns
+- [🕵️ Find Hidden Programs Guide](https://syspulse.pro/blog-hidden-programs) — How to find hidden programs running on Windows before they become a security problem
+- [🚨 11 Signs Your PC Has Been Hacked](https://syspulse.pro/blog-pc-hacked-signs) — Warning signs, how to check for remote access, and what to do about it
+- [🔥 Why Is My CPU at 100%?](https://syspulse.pro/blog-cpu-100) — 7 common causes of high CPU usage and how to fix each one
+- [💾 Why Is My Disk at 100%?](https://syspulse.pro/blog-disk-100) — Why disk usage spikes to 100% when idle and how to find the cause
 
 ### Legal
 - [Privacy Policy](https://syspulse.pro/privacy)
